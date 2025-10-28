@@ -31,4 +31,21 @@ git switch --create feature_be_new_branch
 git push origin feature_be_new_branch
 ```
 
+## Config
+
+```bash
+## for global settings
+git config --global core.autocrlf false
+git config --global core.pager cat
+git config --global core.editor vim
+git config --global init.defaultbranch main
+
+# for this repo
+git config core.autocrlf false
+git config core.pager cat
+git config core.editor vim
+git config init.defaultbranch main
+```
+
+
 
