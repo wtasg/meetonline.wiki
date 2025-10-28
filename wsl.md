@@ -1,0 +1,10 @@
+- Use WSL2
+- `wsl.exe --install debian`
+- `debian` : Run the debian app
+- `sudo apt update && sudo apt upgrade --yes`
+- `sudo apt install --yes vim curl git wget nmap podman tmux`
+- `ssh-keygen -t ed25519`
+- `cat ~/.ssh/id_ed25519.pub` # put this in github ssh keys
+- `eval "$(ssh-agent -s)"`
+- `ssh-add -t 864000 ~/.ssh/id_ed25519`
+- `ssh -T git@github.com`
