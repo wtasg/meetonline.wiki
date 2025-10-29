@@ -1,7 +1,10 @@
-Welcome to the meetonline wiki!
-
----
+# Meetonline.wiki - home
 
 ## Developer Documentation
 
-- [git commands](git-commands)
+- [Setting up repo for development](Setting-up-repo-for-Development.md)
+- [Setting up dev on WSL](Setting-up-dev-on-WSL.md)
+
+- [git commands](git-commands.md)
+
+- [Architecture](Architecture.md)

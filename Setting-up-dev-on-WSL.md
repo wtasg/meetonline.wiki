@@ -1,3 +1,5 @@
+# Meetonline.wiki - Setting up dev for WSL
+
 - Use WSL2
 - `wsl.exe --install debian`
 - `debian` : Run the debian app

@@ -1,4 +1,4 @@
-# Setup for Development
+# Meetonline.wiki - Setting up repo for Development
 
 ## git hooks: pre-commit
 
